@@ -1,0 +1,119 @@
+21:31:01:869  INFO 27760 --- [main] com.hmall.user.UserApplication           : Starting UserApplication using Java 11.0.15.1 on tws with PID 27760 (E:\JavaCloud\SpringCloud微服务—资料\day02-Docker\资料\hmall\user-service\target\classes started by 麻群辉 in E:\JavaCloud\SpringCloud微服务—资料\day02-Docker\资料\hmall)
+21:31:01:874 DEBUG 27760 --- [main] com.hmall.user.UserApplication           : Running with Spring Boot v2.7.12, Spring v5.3.27
+21:31:01:874  INFO 27760 --- [main] com.hmall.user.UserApplication           : The following 1 profile is active: "local"
+21:31:02:985  INFO 27760 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=af7faad2-8e3a-37cc-8e06-da290a3bb79c
+21:31:03:245  INFO 27760 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8084 (http)
+21:31:03:252  INFO 27760 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+21:31:03:252  INFO 27760 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+21:31:03:357  INFO 27760 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+21:31:03:357  INFO 27760 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1431 ms
+21:31:07:833  INFO 27760 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+21:31:07:858  INFO 27760 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+21:31:09:576  INFO 27760 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+21:31:09:781  INFO 27760 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 7fee20cc-7bb3-4886-bc20-e97067bfe449
+21:31:09:812  INFO 27760 --- [main] org.reflections.Reflections              : Reflections took 16 ms to scan 1 urls, producing 3 keys and 6 values 
+21:31:09:830  INFO 27760 --- [main] org.reflections.Reflections              : Reflections took 6 ms to scan 1 urls, producing 4 keys and 9 values 
+21:31:09:838  INFO 27760 --- [main] org.reflections.Reflections              : Reflections took 5 ms to scan 1 urls, producing 3 keys and 10 values 
+21:31:09:840  WARN 27760 --- [main] org.reflections.Reflections              : given scan urls are empty. set urls in the configuration
+21:31:09:844  INFO 27760 --- [main] org.reflections.Reflections              : Reflections took 4 ms to scan 1 urls, producing 1 keys and 5 values 
+21:31:09:852  INFO 27760 --- [main] org.reflections.Reflections              : Reflections took 5 ms to scan 1 urls, producing 1 keys and 7 values 
+21:31:09:859  INFO 27760 --- [main] org.reflections.Reflections              : Reflections took 5 ms to scan 1 urls, producing 2 keys and 8 values 
+21:31:09:861  WARN 27760 --- [main] org.reflections.Reflections              : given scan urls are empty. set urls in the configuration
+21:31:09:861  INFO 27760 --- [main] com.alibaba.nacos.common.remote.client   : [7fee20cc-7bb3-4886-bc20-e97067bfe449] RpcClient init label, labels = {module=naming, source=sdk}
+21:31:09:863  INFO 27760 --- [main] com.alibaba.nacos.common.remote.client   : [7fee20cc-7bb3-4886-bc20-e97067bfe449] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+21:31:09:863  INFO 27760 --- [main] com.alibaba.nacos.common.remote.client   : [7fee20cc-7bb3-4886-bc20-e97067bfe449] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+21:31:09:863  INFO 27760 --- [main] com.alibaba.nacos.common.remote.client   : [7fee20cc-7bb3-4886-bc20-e97067bfe449] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+21:31:09:864  INFO 27760 --- [main] com.alibaba.nacos.common.remote.client   : [7fee20cc-7bb3-4886-bc20-e97067bfe449] Try to connect to server on start up, server: {serverIp = '192.168.81.130', server main port = 8848}
+21:31:11:703  INFO 27760 --- [main] com.alibaba.nacos.common.remote.client   : [7fee20cc-7bb3-4886-bc20-e97067bfe449] Success to connect to server [192.168.81.130:8848] on start up, connectionId = 1752759072499_192.168.81.1_51445
+21:31:11:704  INFO 27760 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [7fee20cc-7bb3-4886-bc20-e97067bfe449] Notify connected event to listeners.
+21:31:11:704  INFO 27760 --- [main] com.alibaba.nacos.common.remote.client   : [7fee20cc-7bb3-4886-bc20-e97067bfe449] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+21:31:11:705  INFO 27760 --- [main] com.alibaba.nacos.common.remote.client   : [7fee20cc-7bb3-4886-bc20-e97067bfe449] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$1048/0x000000080078d440
+21:31:11:749  INFO 27760 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8084 (http) with context path ''
+21:31:11:760  INFO 27760 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP user-service 192.168.81.1:8084 register finished
+21:31:12:252  INFO 27760 --- [nacos-grpc-client-executor-8] com.alibaba.nacos.common.remote.client   : [7fee20cc-7bb3-4886-bc20-e97067bfe449] Receive server push request, request = NotifySubscriberRequest, requestId = 8
+21:31:12:254  INFO 27760 --- [nacos-grpc-client-executor-8] com.alibaba.nacos.common.remote.client   : [7fee20cc-7bb3-4886-bc20-e97067bfe449] Ack server push request, request = NotifySubscriberRequest, requestId = 8
+21:31:13:303  INFO 27760 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+21:31:13:303  INFO 27760 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+21:31:13:305  INFO 27760 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+21:31:13:321  INFO 27760 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+21:31:13:389  INFO 27760 --- [main] com.hmall.user.UserApplication           : Started UserApplication in 13.899 seconds (JVM running for 15.046)
+21:34:47:902  INFO 27760 --- [http-nio-8084-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+21:34:47:902  INFO 27760 --- [http-nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+21:34:47:902  INFO 27760 --- [http-nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+21:34:48:013  INFO 27760 --- [http-nio-8084-exec-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+21:34:48:211  INFO 27760 --- [http-nio-8084-exec-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+21:34:48:213 DEBUG 27760 --- [http-nio-8084-exec-1] c.h.user.mapper.UserMapper.selectOne     : ==>  Preparing: SELECT id,username,password,phone,create_time,update_time,status,balance FROM user WHERE (username = ?)
+21:34:48:224 DEBUG 27760 --- [http-nio-8084-exec-1] c.h.user.mapper.UserMapper.selectOne     : ==> Parameters: jack(String)
+21:34:48:259 DEBUG 27760 --- [http-nio-8084-exec-1] c.h.user.mapper.UserMapper.selectOne     : <==      Total: 1
+21:35:55:050 DEBUG 27760 --- [http-nio-8084-exec-3] c.h.u.mapper.AddressMapper.selectList    : ==>  Preparing: SELECT id,user_id,province,city,town,mobile,street,contact,is_default,notes FROM address WHERE (user_id = ?)
+21:35:55:050 DEBUG 27760 --- [http-nio-8084-exec-3] c.h.u.mapper.AddressMapper.selectList    : ==> Parameters: 1(Long)
+21:35:55:061 DEBUG 27760 --- [http-nio-8084-exec-3] c.h.u.mapper.AddressMapper.selectList    : <==      Total: 4
+21:37:11:622 DEBUG 27760 --- [http-nio-8084-exec-5] c.h.u.mapper.AddressMapper.selectList    : ==>  Preparing: SELECT id,user_id,province,city,town,mobile,street,contact,is_default,notes FROM address WHERE (user_id = ?)
+21:37:11:623 DEBUG 27760 --- [http-nio-8084-exec-5] c.h.u.mapper.AddressMapper.selectList    : ==> Parameters: 1(Long)
+21:37:11:627 DEBUG 27760 --- [http-nio-8084-exec-5] c.h.u.mapper.AddressMapper.selectList    : <==      Total: 4
+21:37:32:323 DEBUG 27760 --- [http-nio-8084-exec-6] c.h.user.mapper.UserMapper.selectOne     : ==>  Preparing: SELECT id,username,password,phone,create_time,update_time,status,balance FROM user WHERE (username = ?)
+21:37:32:323 DEBUG 27760 --- [http-nio-8084-exec-6] c.h.user.mapper.UserMapper.selectOne     : ==> Parameters: jack(String)
+21:37:32:325 DEBUG 27760 --- [http-nio-8084-exec-6] c.h.user.mapper.UserMapper.selectOne     : <==      Total: 1
+21:37:32:466 DEBUG 27760 --- [http-nio-8084-exec-8] c.h.u.mapper.AddressMapper.selectList    : ==>  Preparing: SELECT id,user_id,province,city,town,mobile,street,contact,is_default,notes FROM address WHERE (user_id = ?)
+21:37:32:466 DEBUG 27760 --- [http-nio-8084-exec-8] c.h.u.mapper.AddressMapper.selectList    : ==> Parameters: 1(Long)
+21:37:32:470 DEBUG 27760 --- [http-nio-8084-exec-8] c.h.u.mapper.AddressMapper.selectList    : <==      Total: 4
+21:37:58:520 DEBUG 27760 --- [http-nio-8084-exec-7] c.h.user.mapper.UserMapper.selectOne     : ==>  Preparing: SELECT id,username,password,phone,create_time,update_time,status,balance FROM user WHERE (username = ?)
+21:37:58:521 DEBUG 27760 --- [http-nio-8084-exec-7] c.h.user.mapper.UserMapper.selectOne     : ==> Parameters: jack(String)
+21:37:58:523 DEBUG 27760 --- [http-nio-8084-exec-7] c.h.user.mapper.UserMapper.selectOne     : <==      Total: 1
+21:37:58:668 DEBUG 27760 --- [http-nio-8084-exec-9] c.h.u.mapper.AddressMapper.selectList    : ==>  Preparing: SELECT id,user_id,province,city,town,mobile,street,contact,is_default,notes FROM address WHERE (user_id = ?)
+21:37:58:669 DEBUG 27760 --- [http-nio-8084-exec-9] c.h.u.mapper.AddressMapper.selectList    : ==> Parameters: 1(Long)
+21:37:58:672 DEBUG 27760 --- [http-nio-8084-exec-9] c.h.u.mapper.AddressMapper.selectList    : <==      Total: 4
+21:41:06:314  INFO 27760 --- [http-nio-8084-exec-1] c.h.user.service.Impl.UserServiceImpl    : 开始扣款
+21:41:06:316 DEBUG 27760 --- [http-nio-8084-exec-1] c.h.user.mapper.UserMapper.selectById    : ==>  Preparing: SELECT id,username,password,phone,create_time,update_time,status,balance FROM user WHERE id=?
+21:41:06:317 DEBUG 27760 --- [http-nio-8084-exec-1] c.h.user.mapper.UserMapper.selectById    : ==> Parameters: 1(Long)
+21:41:06:318 DEBUG 27760 --- [http-nio-8084-exec-1] c.h.user.mapper.UserMapper.selectById    : <==      Total: 1
+21:41:06:384 DEBUG 27760 --- [http-nio-8084-exec-1] c.h.user.mapper.UserMapper.updateMoney   : ==>  Preparing: update user set balance = balance - 63800 where id = ?
+21:41:06:384 DEBUG 27760 --- [http-nio-8084-exec-1] c.h.user.mapper.UserMapper.updateMoney   : ==> Parameters: 1(Long)
+21:41:06:388 DEBUG 27760 --- [http-nio-8084-exec-1] c.h.user.mapper.UserMapper.updateMoney   : <==    Updates: 1
+21:41:06:388  INFO 27760 --- [http-nio-8084-exec-1] c.h.user.service.Impl.UserServiceImpl    : 扣款成功
+21:46:01:080 DEBUG 27760 --- [http-nio-8084-exec-3] c.h.u.mapper.AddressMapper.selectList    : ==>  Preparing: SELECT id,user_id,province,city,town,mobile,street,contact,is_default,notes FROM address WHERE (user_id = ?)
+21:46:01:080 DEBUG 27760 --- [http-nio-8084-exec-3] c.h.u.mapper.AddressMapper.selectList    : ==> Parameters: 1(Long)
+21:46:01:083 DEBUG 27760 --- [http-nio-8084-exec-3] c.h.u.mapper.AddressMapper.selectList    : <==      Total: 4
+21:46:09:506  INFO 27760 --- [http-nio-8084-exec-4] c.h.user.service.Impl.UserServiceImpl    : 开始扣款
+21:46:09:507 DEBUG 27760 --- [http-nio-8084-exec-4] c.h.user.mapper.UserMapper.selectById    : ==>  Preparing: SELECT id,username,password,phone,create_time,update_time,status,balance FROM user WHERE id=?
+21:46:09:508 DEBUG 27760 --- [http-nio-8084-exec-4] c.h.user.mapper.UserMapper.selectById    : ==> Parameters: 1(Long)
+21:46:09:509 DEBUG 27760 --- [http-nio-8084-exec-4] c.h.user.mapper.UserMapper.selectById    : <==      Total: 1
+21:46:09:605 DEBUG 27760 --- [http-nio-8084-exec-4] c.h.user.mapper.UserMapper.updateMoney   : ==>  Preparing: update user set balance = balance - 71800 where id = ?
+21:46:09:606 DEBUG 27760 --- [http-nio-8084-exec-4] c.h.user.mapper.UserMapper.updateMoney   : ==> Parameters: 1(Long)
+21:46:09:610 DEBUG 27760 --- [http-nio-8084-exec-4] c.h.user.mapper.UserMapper.updateMoney   : <==    Updates: 1
+21:46:09:610  INFO 27760 --- [http-nio-8084-exec-4] c.h.user.service.Impl.UserServiceImpl    : 扣款成功
+21:47:17:409 DEBUG 27760 --- [http-nio-8084-exec-8] c.h.u.mapper.AddressMapper.selectList    : ==>  Preparing: SELECT id,user_id,province,city,town,mobile,street,contact,is_default,notes FROM address WHERE (user_id = ?)
+21:47:17:410 DEBUG 27760 --- [http-nio-8084-exec-8] c.h.u.mapper.AddressMapper.selectList    : ==> Parameters: 1(Long)
+21:47:17:412 DEBUG 27760 --- [http-nio-8084-exec-8] c.h.u.mapper.AddressMapper.selectList    : <==      Total: 4
+21:47:25:419  INFO 27760 --- [http-nio-8084-exec-7] c.h.user.service.Impl.UserServiceImpl    : 开始扣款
+21:47:25:420 DEBUG 27760 --- [http-nio-8084-exec-7] c.h.user.mapper.UserMapper.selectById    : ==>  Preparing: SELECT id,username,password,phone,create_time,update_time,status,balance FROM user WHERE id=?
+21:47:25:420 DEBUG 27760 --- [http-nio-8084-exec-7] c.h.user.mapper.UserMapper.selectById    : ==> Parameters: 1(Long)
+21:47:25:422 DEBUG 27760 --- [http-nio-8084-exec-7] c.h.user.mapper.UserMapper.selectById    : <==      Total: 1
+21:47:25:520 DEBUG 27760 --- [http-nio-8084-exec-7] c.h.user.mapper.UserMapper.updateMoney   : ==>  Preparing: update user set balance = balance - 641700 where id = ?
+21:47:25:521 DEBUG 27760 --- [http-nio-8084-exec-7] c.h.user.mapper.UserMapper.updateMoney   : ==> Parameters: 1(Long)
+21:47:25:524 DEBUG 27760 --- [http-nio-8084-exec-7] c.h.user.mapper.UserMapper.updateMoney   : <==    Updates: 1
+21:47:25:525  INFO 27760 --- [http-nio-8084-exec-7] c.h.user.service.Impl.UserServiceImpl    : 扣款成功
+21:49:41:403 DEBUG 27760 --- [http-nio-8084-exec-1] c.h.u.mapper.AddressMapper.selectList    : ==>  Preparing: SELECT id,user_id,province,city,town,mobile,street,contact,is_default,notes FROM address WHERE (user_id = ?)
+21:49:41:405 DEBUG 27760 --- [http-nio-8084-exec-1] c.h.u.mapper.AddressMapper.selectList    : ==> Parameters: 1(Long)
+21:49:41:408 DEBUG 27760 --- [http-nio-8084-exec-1] c.h.u.mapper.AddressMapper.selectList    : <==      Total: 4
+21:49:48:825  INFO 27760 --- [http-nio-8084-exec-2] c.h.user.service.Impl.UserServiceImpl    : 开始扣款
+21:49:48:827 DEBUG 27760 --- [http-nio-8084-exec-2] c.h.user.mapper.UserMapper.selectById    : ==>  Preparing: SELECT id,username,password,phone,create_time,update_time,status,balance FROM user WHERE id=?
+21:49:48:827 DEBUG 27760 --- [http-nio-8084-exec-2] c.h.user.mapper.UserMapper.selectById    : ==> Parameters: 1(Long)
+21:49:48:828 DEBUG 27760 --- [http-nio-8084-exec-2] c.h.user.mapper.UserMapper.selectById    : <==      Total: 1
+21:49:48:923 DEBUG 27760 --- [http-nio-8084-exec-2] c.h.user.mapper.UserMapper.updateMoney   : ==>  Preparing: update user set balance = balance - 630400 where id = ?
+21:49:48:923 DEBUG 27760 --- [http-nio-8084-exec-2] c.h.user.mapper.UserMapper.updateMoney   : ==> Parameters: 1(Long)
+21:49:48:927 DEBUG 27760 --- [http-nio-8084-exec-2] c.h.user.mapper.UserMapper.updateMoney   : <==    Updates: 1
+21:49:48:927  INFO 27760 --- [http-nio-8084-exec-2] c.h.user.service.Impl.UserServiceImpl    : 扣款成功
+21:52:00:673  WARN 27760 --- [Thread-7] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+21:52:00:673  WARN 27760 --- [Thread-4] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+21:52:00:673  WARN 27760 --- [Thread-4] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+21:52:00:678  WARN 27760 --- [Thread-7] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+21:52:01:159  INFO 27760 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
+21:52:01:164  INFO 27760 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
+21:52:01:497  INFO 27760 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown rpc client, set status to shutdown
+21:52:01:497  INFO 27760 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@3c607cb4[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
+21:52:01:497  INFO 27760 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Close current connection 1752759072499_192.168.81.1_51445
+21:52:01:499  INFO 27760 --- [nacos-grpc-client-executor-269] c.a.n.c.remote.client.grpc.GrpcClient    : [1752759072499_192.168.81.1_51445]Ignore complete event,isRunning:false,isAbandon=false
+21:52:01:504  INFO 27760 --- [SpringApplicationShutdownHook] c.a.n.c.remote.client.grpc.GrpcClient    : Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@2fd7814d[Running, pool size = 5, active threads = 0, queued tasks = 0, completed tasks = 270]
+21:52:01:511  INFO 27760 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+21:52:01:537  INFO 27760 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
